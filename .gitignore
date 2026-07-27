@@ -1,0 +1,12 @@
+*.dat
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store
+
+__MACOSX/
+._*
+*.zip
